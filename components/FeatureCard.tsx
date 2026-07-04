@@ -1,0 +1,2 @@
+import type { LucideIcon } from "lucide-react";
+export function FeatureCard({ icon: Icon, title, description }: { icon: LucideIcon; title: string; description: string }) { return <article className="glass card-hover rounded-2xl p-6 sm:p-7"><div className="grid size-11 place-items-center rounded-xl border border-indigo-400/20 bg-indigo-500/10 text-indigo-300"><Icon size={21}/></div><h3 className="mt-5 font-[family-name:var(--font-manrope)] text-lg font-semibold">{title}</h3><p className="mt-3 text-sm leading-7 text-[#9da1b6]">{description}</p></article> }

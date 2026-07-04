@@ -1,0 +1,2 @@
+import { Button } from "@/components/Button";
+export default function NotFound(){return <section className="shell grid min-h-[70vh] place-items-center py-20 text-center"><div><p className="gradient-text font-[family-name:var(--font-manrope)] text-8xl font-bold">404</p><h1 className="mt-5 text-3xl font-semibold">This page wandered off.</h1><p className="mt-4 text-[#9da1b6]">Let’s get you back to the growth plan.</p><Button href="/" className="mt-8">Back to Home</Button></div></section>}

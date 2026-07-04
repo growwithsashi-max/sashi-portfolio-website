@@ -1,0 +1,3 @@
+export function SectionHeading({ eyebrow, title, description, align = "left" }: { eyebrow: string; title: string; description?: string; align?: "left" | "center" }) {
+  return <div className={`max-w-3xl ${align === "center" ? "mx-auto text-center" : ""}`}><span className={`eyebrow ${align === "center" ? "justify-center before:hidden" : ""}`}>{eyebrow}</span><h2 className="mt-5 font-[family-name:var(--font-manrope)] text-3xl font-semibold leading-tight tracking-[-.035em] text-white sm:text-4xl lg:text-5xl">{title}</h2>{description && <p className="mt-5 text-base leading-8 text-[#a7abc0] sm:text-lg">{description}</p>}</div>;
+}

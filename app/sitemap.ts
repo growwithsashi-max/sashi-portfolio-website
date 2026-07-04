@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next"; import { posts, services } from "@/data/site";
+export default function sitemap():MetadataRoute.Sitemap{const base="https://growwithsashi.com";return ["","/about","/services","/blog","/contact",...services.map(s=>`/services/${s.slug}`),...posts.map(p=>`/blog/${p.slug}`)].map(url=>({url:`${base}${url}`,lastModified:new Date(),changeFrequency:url.includes("blog")?"weekly":"monthly" as const,priority:url===""?1:.8}))}
